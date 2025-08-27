@@ -12,11 +12,16 @@
     */
 
     //ENTRADA
+const filaDeAtendimento = ["Ana", "Bruno", "Carla"];
 
+const novoCliente = prompt("Informe o nome do novo cliente:");
+const clienteAtendido = prompt("Qual cliente já foi atendido?");
 
     //PROCESSAMENTO
-
+filaDeAtendimento.push(novoCliente)
+const posicao = filaDeAtendimento.indexOf(clienteAtendido);
+filaDeAtendimento.splice(posicao, 1)
 
     //SAÍDA
-
+alert(filaDeAtendimento.join(", "))
 </script>

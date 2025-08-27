@@ -14,11 +14,12 @@
     */
 
     //ENTRADA
-
-
+const playlist = ["Everlong", "The Pretender", "Learn to Fly"];
+const musicaAdicionada = prompt(`Insira o nome da música a ser adicionada:`);
     //PROCESSAMENTO
-
+playlist.push(musicaAdicionada);
+playlist.shift();
 
     //SAÍDA
-    
+alert(playlist.join(", "));
 </script>
